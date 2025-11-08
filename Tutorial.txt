@@ -1,0 +1,8 @@
+untuk pc = clik 2 kali lalu akan muncul CMD dan masukan port minecraft kalian ke dalam CMD tersebut.
+
+
+Untuk Android = (langkah 1). intal Termux lalu click file Minecraft tunnel.sh nya setelah itu pilih Termux.
+(langakh 2). ketik command chmod +x Minecraft tunnel.sh kalu click enter. (langkah 3). ketik command ./Minecraft tunnel.sh lalu masukan port minecraft kalian
+
+
+Makasih telah membaca sampai akhir ingat membaca adalah kunci untuk memahami lebih dalam setiap sudut kehidupan.
